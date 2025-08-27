@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export USE_GEMINI_API=true)",
+      "Bash(python:*)",
+      "Bash(uv run:*)",
+      "Bash(timeout:*)",
+      "Bash(uv add:*)",
+      "Bash(uv sync:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
